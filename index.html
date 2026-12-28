@@ -1,0 +1,236 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="APNA WORLD is a digital shopping platform connecting customers with local shops in Pakistan.">
+<meta name="theme-color" content="#084936">
+<title>APNA WORLD | Your World, Your Market</title>
+<style>
+:root {
+  --green: #0c6b4d;
+  --deep: #084936;
+  --bright: #3ddc97;
+  --gold: #c47e09;
+  --ivory: #f7f4ef;
+  --text: #18352b;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--ivory);
+  color: var(--text);
+  line-height: 1.7;
+}
+header {
+  background: var(--deep);
+  color: white;
+  padding: 18px 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+.logo { font-size: 25px; font-weight: 800; letter-spacing: 1px; }
+.logo span { color: var(--bright); }
+nav { display: flex; gap: 24px; flex-wrap: wrap; }
+nav a { color: white; text-decoration: none; font-size: 14px; }
+nav a:hover { color: var(--bright); }
+.hero {
+  background: linear-gradient(135deg, #084936, #0c6b4d);
+  color: white;
+  padding: 95px 8%;
+  text-align: center;
+}
+.hero .tag {
+  display: inline-block;
+  color: #d7ffeb;
+  border: 1px solid #70d8a9;
+  padding: 5px 16px;
+  border-radius: 30px;
+  font-size: 13px;
+  margin-bottom: 22px;
+}
+.hero h1 { font-size: clamp(38px, 7vw, 66px); line-height: 1.15; }
+.hero h1 span { color: var(--bright); }
+.hero p {
+  max-width: 690px;
+  margin: 22px auto 0;
+  color: #e0f2e9;
+  font-size: 18px;
+}
+.hero .button {
+  display: inline-block;
+  margin-top: 30px;
+  background: var(--gold);
+  color: white;
+  padding: 12px 27px;
+  border-radius: 12px;
+  text-decoration: none;
+  font-weight: bold;
+}
+section { padding: 70px 8%; }
+.section-title { text-align: center; margin-bottom: 38px; }
+.section-title h2 { color: var(--deep); font-size: 32px; }
+.section-title p { color: #65776e; margin-top: 8px; }
+.about {
+  max-width: 850px;
+  margin: auto;
+  text-align: center;
+  font-size: 17px;
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 22px;
+}
+.card {
+  background: white;
+  padding: 28px;
+  border-radius: 18px;
+  border: 1px solid #e7e9e2;
+  box-shadow: 0 8px 24px rgba(8,73,54,.06);
+}
+.card .symbol { font-size: 32px; }
+.card h3 { color: var(--green); margin: 12px 0 8px; }
+.card p { color: #65776e; font-size: 15px; }
+.highlight { background: #e8f3ec; }
+.steps {
+  max-width: 850px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 18px;
+}
+.step {
+  text-align: center;
+  background: white;
+  border-radius: 16px;
+  padding: 25px 18px;
+}
+.step strong {
+  display: inline-grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: var(--green);
+  color: white;
+  margin-bottom: 12px;
+}
+footer {
+  background: #063b2c;
+  color: #e0f2e9;
+  text-align: center;
+  padding: 30px 7%;
+  font-size: 14px;
+}
+footer strong { color: var(--bright); }
+@media(max-width:600px) {
+  header { justify-content: center; text-align: center; }
+  nav { justify-content: center; gap: 14px; }
+  .hero { padding: 70px 6%; }
+  section { padding: 55px 6%; }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">APNA <span>WORLD</span></div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About Us</a>
+    <a href="#services">Services</a>
+    <a href="#how">How It Works</a>
+  </nav>
+</header>
+
+<main>
+  <div class="hero" id="home">
+    <div class="tag">YOUR WORLD, YOUR MARKET</div>
+    <h1>Shopping Made <span>Closer</span></h1>
+    <p>
+      APNA WORLD is a digital shopping platform designed to connect
+      customers with local shops and make everyday shopping easier.
+    </p>
+    <a class="button" href="#about">Discover APNA WORLD</a>
+  </div>
+
+  <section id="about">
+    <div class="section-title">
+      <h2>About APNA WORLD</h2>
+      <p>A platform built around customers and local businesses.</p>
+    </div>
+    <div class="about">
+      <p>
+        APNA WORLD aims to bring customers and local shopkeepers together
+        through a convenient digital platform. Our goal is to make it easier
+        to discover nearby shops, explore products and place orders while
+        helping local businesses connect with more customers.
+      </p>
+    </div>
+  </section>
+
+  <section class="highlight" id="services">
+    <div class="section-title">
+      <h2>Our Platform</h2>
+      <p>Useful tools for customers, shopkeepers and administrators.</p>
+    </div>
+    <div class="cards">
+      <article class="card">
+        <div class="symbol">🛍️</div>
+        <h3>For Customers</h3>
+        <p>Explore shops and products, search for items, manage your cart
+        and place orders through the platform.</p>
+      </article>
+      <article class="card">
+        <div class="symbol">🏪</div>
+        <h3>For Shopkeepers</h3>
+        <p>Manage shop information, products and orders through dedicated
+        shopkeeper tools.</p>
+      </article>
+      <article class="card">
+        <div class="symbol">📊</div>
+        <h3>Business Management</h3>
+        <p>Administrative tools help manage platform operations and
+        support participating shops.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="how">
+    <div class="section-title">
+      <h2>How It Works</h2>
+      <p>A simple way to connect with local shopping.</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <strong>1</strong>
+        <h3>Discover</h3>
+        <p>Explore available shops and products.</p>
+      </div>
+      <div class="step">
+        <strong>2</strong>
+        <h3>Choose</h3>
+        <p>Select the products you need.</p>
+      </div>
+      <div class="step">
+        <strong>3</strong>
+        <h3>Order</h3>
+        <p>Place your order through the platform.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p><strong>APNA WORLD</strong> — Your World, Your Market</p>
+  <p>Connecting customers with local businesses in Pakistan.</p>
+  <p>© <span id="year">2026</span> APNA WORLD. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
